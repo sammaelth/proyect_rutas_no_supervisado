@@ -1,0 +1,301 @@
+id_viaje,estacion_origen,estacion_destino,hora_dia,dia_semana,clima,pasajeros_estimados,tiempo_viaje_min,congestion_alta,cluster
+1,Bosa,Portal Sur,13,Martes,Despejado,53,4.5,0,0
+2,Héroes,Bosa,18,Lunes,Despejado,187,40.7,1,1
+3,Héroes,General Santander,22,Jueves,Despejado,120,22.5,0,2
+4,Portal Sur,Venecia,18,Miercoles,Despejado,215,14.7,1,1
+5,Calle 45,Bosa,16,Domingo,Despejado,73,22.5,0,2
+6,Portal Sur,Calle 76,22,Lunes,Lluvia_Fuerte,110,38.3,0,2
+7,Jiménez,General Santander,7,Lunes,Lluvia_Leve,199,17.4,1,1
+8,Ricaurte,Calle 76,16,Martes,Despejado,107,13.5,0,2
+9,Ricaurte,Bosa,10,Viernes,Lluvia_Leve,94,15.9,0,0
+10,Héroes,General Santander,15,Domingo,Lluvia_Leve,74,26.1,0,2
+11,Jiménez,Calle 45,13,Lunes,Despejado,106,4.5,0,0
+12,Calle 76,Calle 45,19,Martes,Despejado,188,13.4,1,2
+13,Ricaurte,Calle 45,17,Miercoles,Despejado,194,14.6,1,1
+14,Portal Sur,Bosa,9,Sabado,Despejado,133,4.5,0,0
+15,Bosa,Calle 45,17,Viernes,Lluvia_Fuerte,193,42.6,1,1
+16,Portal Sur,Bosa,22,Domingo,Despejado,106,4.5,0,2
+17,Ricaurte,Calle 45,10,Jueves,Despejado,109,9.0,0,0
+18,Venecia,Bosa,14,Domingo,Lluvia_Leve,65,6.4,0,0
+19,Venecia,Portal Sur,15,Jueves,Despejado,86,9.0,0,0
+20,Ricaurte,General Santander,6,Martes,Lluvia_Fuerte,168,17.2,1,1
+21,Héroes,Venecia,9,Sabado,Despejado,135,27.0,0,1
+22,Ricaurte,Calle 45,11,Viernes,Lluvia_Leve,107,11.3,0,0
+23,Jiménez,Calle 76,21,Jueves,Despejado,90,9.0,0,2
+24,Jiménez,Portal Sur,22,Martes,Despejado,62,22.5,0,2
+25,Portal Sur,General Santander,7,Lunes,Lluvia_Fuerte,178,26.9,1,1
+26,Héroes,Venecia,20,Martes,Lluvia_Leve,118,28.7,0,2
+27,Calle 45,Jiménez,18,Jueves,Despejado,159,14.1,0,2
+28,Bosa,Portal Sur,17,Sabado,Despejado,53,4.5,0,0
+29,General Santander,Héroes,11,Viernes,Despejado,94,22.5,0,0
+30,Venecia,Ricaurte,19,Martes,Lluvia_Fuerte,147,27.9,1,2
+31,Bosa,Portal Sur,22,Domingo,Despejado,51,4.5,0,2
+32,General Santander,Venecia,18,Jueves,Despejado,218,9.9,1,1
+33,Calle 45,Portal Sur,17,Miercoles,Lluvia_Fuerte,186,43.7,1,1
+34,Héroes,Calle 76,9,Martes,Despejado,85,4.5,0,0
+35,Héroes,Portal Sur,15,Lunes,Despejado,137,36.0,0,1
+36,Héroes,Venecia,6,Viernes,Despejado,176,32.5,1,1
+37,General Santander,Calle 45,8,Viernes,Despejado,154,19.1,0,1
+38,Héroes,Jiménez,13,Martes,Lluvia_Leve,107,15.7,0,0
+39,Venecia,Ricaurte,19,Miercoles,Lluvia_Fuerte,119,26.2,1,2
+40,Bosa,Héroes,22,Martes,Despejado,56,31.5,0,2
+41,Jiménez,Bosa,12,Miercoles,Despejado,142,18.0,0,0
+42,Héroes,Ricaurte,21,Lunes,Lluvia_Leve,139,21.8,0,2
+43,Bosa,Venecia,13,Lunes,Lluvia_Fuerte,110,9.3,0,0
+44,Ricaurte,General Santander,15,Martes,Lluvia_Leve,109,7.2,0,0
+45,Portal Sur,Bosa,18,Domingo,Despejado,70,4.5,0,2
+46,Venecia,Ricaurte,10,Sabado,Despejado,94,9.0,0,0
+47,Héroes,Portal Sur,8,Lunes,Lluvia_Fuerte,184,53.8,1,1
+48,Venecia,Calle 45,9,Lunes,Despejado,45,18.0,0,0
+49,Jiménez,General Santander,12,Sabado,Despejado,131,9.0,0,0
+50,Venecia,General Santander,10,Domingo,Lluvia_Leve,92,6.1,0,0
+51,Jiménez,Calle 45,12,Miercoles,Despejado,85,4.5,0,0
+52,Portal Sur,Calle 76,12,Martes,Lluvia_Leve,129,33.8,0,1
+53,General Santander,Héroes,5,Sabado,Despejado,82,22.5,0,0
+54,Ricaurte,Bosa,13,Miercoles,Lluvia_Leve,132,17.5,0,0
+55,Héroes,Jiménez,5,Lunes,Lluvia_Fuerte,98,20.4,0,0
+56,Ricaurte,Portal Sur,8,Viernes,Despejado,216,29.9,1,1
+57,Bosa,Calle 45,11,Miercoles,Despejado,95,22.5,0,0
+58,Portal Sur,General Santander,16,Jueves,Despejado,121,13.5,0,2
+59,Jiménez,Bosa,14,Viernes,Despejado,122,18.0,0,0
+60,Calle 45,Ricaurte,22,Martes,Despejado,88,9.0,0,2
+61,Venecia,Ricaurte,17,Viernes,Lluvia_Leve,166,18.9,1,2
+62,Jiménez,Calle 76,19,Jueves,Lluvia_Leve,250,23.8,1,1
+63,Venecia,Bosa,14,Viernes,Lluvia_Leve,82,6.2,0,0
+64,General Santander,Ricaurte,12,Domingo,Despejado,43,4.5,0,0
+65,Portal Sur,General Santander,20,Viernes,Lluvia_Leve,83,16.0,0,2
+66,General Santander,Calle 45,20,Jueves,Despejado,40,13.5,0,2
+67,Bosa,Calle 45,12,Martes,Lluvia_Leve,106,25.2,0,0
+68,Héroes,General Santander,8,Jueves,Despejado,247,34.4,1,1
+69,Jiménez,Calle 76,21,Jueves,Lluvia_Leve,144,12.7,0,2
+70,Calle 76,Héroes,13,Domingo,Despejado,75,4.5,0,0
+71,Héroes,Calle 76,12,Miercoles,Despejado,103,4.5,0,0
+72,Ricaurte,Jiménez,15,Viernes,Despejado,86,4.5,0,0
+73,Calle 45,Venecia,11,Lunes,Despejado,82,18.0,0,0
+74,Héroes,Calle 76,18,Lunes,Despejado,235,14.9,1,1
+75,Portal Sur,Calle 45,20,Lunes,Lluvia_Fuerte,122,32.9,0,2
+76,Calle 45,General Santander,20,Martes,Despejado,102,13.5,0,2
+77,Portal Sur,Calle 45,15,Sabado,Lluvia_Leve,134,28.9,0,1
+78,Calle 76,Venecia,22,Lunes,Lluvia_Fuerte,43,26.9,0,2
+79,Calle 45,Venecia,19,Martes,Despejado,178,24.5,1,1
+80,Jiménez,Héroes,17,Miercoles,Lluvia_Leve,225,20.6,1,1
+81,Héroes,Portal Sur,16,Martes,Lluvia_Leve,89,37.6,0,2
+82,General Santander,Héroes,5,Viernes,Despejado,56,22.5,0,0
+83,Calle 76,Bosa,11,Jueves,Lluvia_Leve,87,28.9,0,0
+84,Bosa,Venecia,14,Lunes,Despejado,79,4.5,0,0
+85,Calle 45,Héroes,11,Lunes,Despejado,71,9.0,0,0
+86,Bosa,Ricaurte,8,Domingo,Lluvia_Fuerte,45,19.2,0,0
+87,Calle 45,Jiménez,7,Viernes,Lluvia_Leve,165,15.2,1,1
+88,Calle 45,Jiménez,19,Sabado,Despejado,62,4.5,0,2
+89,Héroes,Ricaurte,22,Domingo,Despejado,141,18.0,0,2
+90,Ricaurte,Jiménez,12,Domingo,Lluvia_Fuerte,123,10.8,0,0
+91,Calle 76,Calle 45,15,Lunes,Despejado,81,4.5,0,0
+92,Venecia,Calle 76,11,Miercoles,Lluvia_Leve,83,24.7,0,0
+93,Ricaurte,Portal Sur,21,Martes,Despejado,127,18.0,0,2
+94,Héroes,General Santander,20,Sabado,Lluvia_Leve,142,24.0,0,2
+95,Ricaurte,General Santander,17,Sabado,Despejado,122,4.5,0,2
+96,Héroes,Jiménez,18,Sabado,Despejado,127,13.5,0,2
+97,Calle 76,Ricaurte,14,Miercoles,Despejado,64,13.5,0,0
+98,Jiménez,Bosa,22,Domingo,Lluvia_Leve,90,21.3,0,2
+99,Ricaurte,Héroes,8,Domingo,Despejado,100,18.0,0,0
+100,Venecia,Ricaurte,5,Sabado,Despejado,75,9.0,0,0
+101,Portal Sur,Héroes,22,Miercoles,Lluvia_Leve,96,39.7,0,2
+102,Calle 76,Bosa,5,Viernes,Despejado,101,27.0,0,0
+103,Calle 76,Jiménez,10,Lunes,Despejado,101,9.0,0,0
+104,Bosa,Héroes,17,Jueves,Despejado,125,37.5,0,1
+105,Ricaurte,Bosa,12,Lunes,Despejado,132,13.5,0,0
+106,General Santander,Calle 45,19,Jueves,Despejado,183,22.5,1,1
+107,Portal Sur,Bosa,11,Sabado,Despejado,75,4.5,0,0
+108,General Santander,Venecia,22,Lunes,Despejado,92,4.5,0,2
+109,Calle 76,Héroes,14,Lunes,Despejado,76,4.5,0,0
+110,Calle 76,Bosa,12,Miercoles,Lluvia_Leve,65,29.6,0,0
+111,Héroes,General Santander,9,Miercoles,Lluvia_Leve,70,24.4,0,0
+112,Ricaurte,Héroes,19,Lunes,Despejado,224,29.6,1,1
+113,Héroes,Calle 76,19,Lunes,Despejado,242,13.7,1,1
+114,Portal Sur,Bosa,12,Sabado,Lluvia_Leve,86,7.7,0,0
+115,Ricaurte,Portal Sur,10,Jueves,Despejado,145,18.0,0,0
+116,Ricaurte,Venecia,18,Sabado,Lluvia_Leve,86,11.4,0,2
+117,Jiménez,Héroes,8,Domingo,Despejado,134,13.5,0,0
+118,Calle 76,Ricaurte,17,Domingo,Lluvia_Leve,44,16.1,0,2
+119,Jiménez,Ricaurte,15,Lunes,Lluvia_Fuerte,138,11.1,0,0
+120,Portal Sur,Calle 76,18,Lunes,Despejado,239,40.0,1,1
+121,Calle 76,Portal Sur,11,Miercoles,Despejado,76,31.5,0,0
+122,Calle 76,Héroes,8,Lunes,Lluvia_Fuerte,185,17.4,1,1
+123,Héroes,Calle 45,7,Martes,Lluvia_Fuerte,203,23.0,1,1
+124,Calle 76,Ricaurte,21,Sabado,Despejado,101,13.5,0,2
+125,Calle 76,General Santander,19,Viernes,Despejado,192,27.2,1,1
+126,Venecia,Bosa,13,Domingo,Lluvia_Leve,93,6.8,0,0
+127,Héroes,Ricaurte,5,Miercoles,Lluvia_Leve,149,19.9,0,1
+128,Héroes,Calle 76,16,Miercoles,Despejado,141,4.5,0,0
+129,Calle 76,Jiménez,11,Sabado,Despejado,89,9.0,0,0
+130,General Santander,Calle 45,6,Miercoles,Lluvia_Leve,182,28.9,1,1
+131,Venecia,Calle 76,6,Martes,Despejado,207,28.2,1,1
+132,Calle 76,Bosa,21,Jueves,Despejado,58,27.0,0,2
+133,Calle 45,Venecia,7,Jueves,Lluvia_Leve,164,29.9,1,1
+134,Bosa,Jiménez,22,Jueves,Lluvia_Fuerte,102,26.4,0,2
+135,Portal Sur,Bosa,12,Sabado,Lluvia_Leve,103,7.9,0,0
+136,Calle 45,Bosa,8,Jueves,Despejado,205,27.7,1,1
+137,Jiménez,Portal Sur,14,Miercoles,Despejado,85,22.5,0,0
+138,Héroes,Calle 45,10,Martes,Despejado,127,9.0,0,0
+139,General Santander,Calle 76,9,Martes,Despejado,72,18.0,0,0
+140,Calle 76,Ricaurte,5,Domingo,Despejado,76,13.5,0,0
+141,Héroes,Venecia,7,Jueves,Lluvia_Fuerte,238,40.2,1,1
+142,Ricaurte,General Santander,17,Domingo,Despejado,102,4.5,0,2
+143,Jiménez,Ricaurte,14,Lunes,Lluvia_Fuerte,118,8.5,0,0
+144,Portal Sur,Calle 76,14,Domingo,Lluvia_Leve,112,34.6,0,1
+145,Ricaurte,Venecia,8,Sabado,Lluvia_Leve,124,11.6,0,0
+146,Jiménez,Venecia,7,Miercoles,Despejado,200,19.4,1,1
+147,Héroes,Jiménez,21,Viernes,Lluvia_Fuerte,89,22.1,0,2
+148,Calle 76,Ricaurte,15,Domingo,Despejado,49,13.5,0,0
+149,Venecia,General Santander,17,Domingo,Lluvia_Leve,86,6.2,0,2
+150,Calle 45,Portal Sur,13,Viernes,Despejado,87,27.0,0,0
+151,Ricaurte,Calle 45,16,Lunes,Lluvia_Leve,120,12.0,0,2
+152,Héroes,Jiménez,12,Sabado,Despejado,148,13.5,0,0
+153,Ricaurte,Calle 45,8,Martes,Despejado,168,14.8,1,1
+154,General Santander,Venecia,17,Jueves,Despejado,205,13.6,1,1
+155,Venecia,Calle 45,8,Domingo,Despejado,92,18.0,0,0
+156,Ricaurte,Portal Sur,16,Martes,Despejado,117,18.0,0,2
+157,Jiménez,Bosa,16,Viernes,Lluvia_Fuerte,106,24.0,0,2
+158,General Santander,Bosa,19,Lunes,Lluvia_Leve,115,21.6,1,2
+159,Venecia,General Santander,7,Domingo,Lluvia_Leve,66,7.5,0,0
+160,General Santander,Jiménez,9,Domingo,Lluvia_Fuerte,40,14.4,0,0
+161,Venecia,Héroes,22,Miercoles,Lluvia_Leve,54,30.2,0,2
+162,Portal Sur,Venecia,5,Miercoles,Lluvia_Leve,108,11.3,0,0
+163,Venecia,Ricaurte,6,Martes,Lluvia_Leve,184,21.9,1,1
+164,Jiménez,Bosa,19,Viernes,Despejado,206,29.4,1,1
+165,Héroes,Ricaurte,19,Sabado,Lluvia_Fuerte,82,26.2,0,2
+166,Calle 45,Bosa,20,Sabado,Lluvia_Fuerte,49,31.0,0,2
+167,Jiménez,Venecia,7,Martes,Despejado,255,21.2,1,1
+168,Héroes,Ricaurte,19,Viernes,Lluvia_Leve,214,26.9,1,1
+169,Héroes,General Santander,18,Jueves,Lluvia_Fuerte,229,36.8,1,1
+170,Bosa,Jiménez,18,Miercoles,Lluvia_Leve,166,30.5,1,1
+171,Bosa,Héroes,7,Jueves,Despejado,208,37.4,1,1
+172,Portal Sur,Jiménez,8,Jueves,Despejado,268,32.5,1,1
+173,Ricaurte,Héroes,16,Lunes,Despejado,91,18.0,0,2
+174,Calle 76,General Santander,8,Miercoles,Lluvia_Leve,164,31.3,1,1
+175,Calle 45,Portal Sur,13,Lunes,Despejado,79,27.0,0,0
+176,Jiménez,Héroes,5,Martes,Lluvia_Fuerte,113,18.2,0,0
+177,Portal Sur,Bosa,21,Martes,Despejado,128,4.5,0,2
+178,Venecia,Jiménez,14,Sabado,Despejado,50,13.5,0,0
+179,Portal Sur,Venecia,10,Domingo,Lluvia_Leve,78,11.6,0,0
+180,Calle 45,Calle 76,19,Jueves,Despejado,182,11.9,1,2
+181,Bosa,Ricaurte,20,Viernes,Lluvia_Leve,45,15.6,0,2
+182,Portal Sur,Héroes,11,Miercoles,Lluvia_Fuerte,101,41.3,0,1
+183,Jiménez,Bosa,5,Jueves,Lluvia_Leve,86,20.5,0,0
+184,General Santander,Jiménez,7,Jueves,Lluvia_Fuerte,142,22.7,1,1
+185,Jiménez,Calle 45,17,Sabado,Lluvia_Leve,100,7.0,0,2
+186,Jiménez,Venecia,19,Domingo,Lluvia_Leve,108,16.1,0,2
+187,Bosa,General Santander,18,Viernes,Despejado,145,20.1,0,2
+188,Jiménez,General Santander,15,Domingo,Despejado,145,9.0,0,0
+189,Bosa,General Santander,16,Miercoles,Lluvia_Leve,58,11.1,0,0
+190,Venecia,Ricaurte,11,Martes,Lluvia_Leve,49,10.9,0,0
+191,Calle 76,Héroes,19,Sabado,Lluvia_Fuerte,81,12.8,0,2
+192,Jiménez,Venecia,19,Lunes,Despejado,226,22.6,1,1
+193,Jiménez,Bosa,14,Jueves,Despejado,78,18.0,0,0
+194,Ricaurte,Bosa,7,Viernes,Despejado,226,22.4,1,1
+195,Portal Sur,Calle 76,11,Miercoles,Lluvia_Leve,128,35.4,0,1
+196,Calle 76,Bosa,15,Sabado,Despejado,62,27.0,0,2
+197,Portal Sur,General Santander,19,Jueves,Despejado,184,24.9,1,1
+198,Calle 45,Héroes,15,Sabado,Despejado,82,9.0,0,0
+199,Bosa,Jiménez,8,Viernes,Lluvia_Leve,162,31.2,1,1
+200,Venecia,Jiménez,7,Viernes,Lluvia_Leve,173,28.5,1,1
+201,Calle 45,Venecia,7,Miercoles,Despejado,204,23.9,1,1
+202,Héroes,Bosa,18,Viernes,Despejado,200,43.2,1,1
+203,Jiménez,Calle 76,11,Martes,Lluvia_Fuerte,81,14.5,0,0
+204,Bosa,Portal Sur,15,Domingo,Lluvia_Leve,88,6.4,0,0
+205,Venecia,Héroes,19,Lunes,Despejado,168,36.3,1,1
+206,Calle 76,General Santander,22,Martes,Despejado,100,18.0,0,2
+207,General Santander,Jiménez,19,Jueves,Lluvia_Leve,190,21.6,1,1
+208,General Santander,Venecia,13,Lunes,Lluvia_Leve,87,7.4,0,0
+209,Bosa,Héroes,14,Lunes,Lluvia_Leve,74,34.1,0,2
+210,Héroes,Venecia,18,Lunes,Lluvia_Fuerte,224,46.8,1,1
+211,Calle 45,Portal Sur,17,Viernes,Despejado,164,34.6,0,1
+212,Portal Sur,Jiménez,8,Domingo,Lluvia_Leve,127,24.4,0,1
+213,Portal Sur,Ricaurte,20,Sabado,Lluvia_Leve,134,21.0,0,2
+214,Bosa,Portal Sur,13,Martes,Lluvia_Leve,110,8.4,0,0
+215,Héroes,Calle 45,8,Domingo,Despejado,101,9.0,0,0
+216,Portal Sur,General Santander,18,Sabado,Lluvia_Leve,120,15.3,0,2
+217,Calle 76,Portal Sur,21,Viernes,Despejado,58,31.5,0,2
+218,Ricaurte,Calle 45,5,Viernes,Despejado,118,9.0,0,0
+219,Bosa,Jiménez,7,Viernes,Despejado,209,23.1,1,1
+220,Calle 76,Portal Sur,17,Miercoles,Despejado,134,42.0,0,1
+221,Jiménez,General Santander,8,Domingo,Despejado,106,9.0,0,0
+222,Portal Sur,Jiménez,22,Miercoles,Lluvia_Leve,108,25.9,0,2
+223,Calle 76,Héroes,10,Domingo,Despejado,98,4.5,0,0
+224,Portal Sur,Ricaurte,11,Lunes,Lluvia_Leve,75,21.8,0,0
+225,Héroes,Calle 45,22,Jueves,Despejado,93,9.0,0,2
+226,Jiménez,Portal Sur,15,Miercoles,Despejado,120,22.5,0,2
+227,Calle 45,Calle 76,17,Miercoles,Lluvia_Fuerte,217,21.6,1,1
+228,Héroes,Ricaurte,7,Sabado,Despejado,134,18.0,0,0
+229,Venecia,Ricaurte,15,Lunes,Despejado,77,9.0,0,0
+230,Ricaurte,Calle 76,18,Martes,Lluvia_Leve,203,27.4,1,1
+231,Calle 45,Ricaurte,6,Lunes,Lluvia_Leve,184,21.0,1,1
+232,Venecia,Portal Sur,9,Domingo,Lluvia_Leve,96,10.6,0,0
+233,Bosa,General Santander,16,Miercoles,Despejado,44,9.0,0,0
+234,Venecia,Calle 76,16,Miercoles,Despejado,49,22.5,0,2
+235,Venecia,Jiménez,17,Miercoles,Lluvia_Leve,148,20.6,1,2
+236,Héroes,Calle 45,22,Lunes,Despejado,115,9.0,0,2
+237,Calle 76,General Santander,14,Sabado,Lluvia_Fuerte,102,23.0,0,0
+238,Venecia,Bosa,19,Martes,Lluvia_Fuerte,171,24.0,1,1
+239,Jiménez,Héroes,7,Viernes,Despejado,227,23.5,1,1
+240,Venecia,Jiménez,21,Martes,Despejado,65,13.5,0,2
+241,Venecia,General Santander,20,Lunes,Despejado,87,4.5,0,2
+242,Calle 76,Venecia,7,Lunes,Despejado,204,30.4,1,1
+243,Calle 45,Bosa,9,Miercoles,Lluvia_Leve,97,25.2,0,0
+244,Héroes,Jiménez,9,Domingo,Lluvia_Leve,107,17.4,0,0
+245,Calle 45,Portal Sur,8,Viernes,Despejado,141,34.3,0,1
+246,General Santander,Jiménez,21,Miercoles,Lluvia_Leve,72,11.0,0,2
+247,Héroes,Ricaurte,9,Sabado,Despejado,130,18.0,0,0
+248,Héroes,Venecia,9,Martes,Lluvia_Leve,129,30.8,0,1
+249,Portal Sur,Héroes,7,Lunes,Lluvia_Fuerte,210,52.5,1,1
+250,Portal Sur,Calle 76,22,Miercoles,Lluvia_Leve,113,33.6,0,2
+251,Calle 45,Ricaurte,19,Lunes,Lluvia_Leve,158,19.6,1,2
+252,Jiménez,Venecia,15,Domingo,Lluvia_Leve,116,15.3,0,0
+253,Jiménez,Bosa,15,Martes,Despejado,108,18.0,0,2
+254,General Santander,Venecia,8,Lunes,Despejado,214,13.8,1,1
+255,General Santander,Venecia,15,Viernes,Lluvia_Leve,64,7.9,0,0
+256,Calle 76,Héroes,20,Miercoles,Despejado,51,4.5,0,2
+257,Calle 45,Calle 76,12,Martes,Despejado,46,4.5,0,0
+258,Portal Sur,Ricaurte,20,Viernes,Lluvia_Fuerte,129,24.7,0,2
+259,Bosa,Calle 45,9,Miercoles,Lluvia_Leve,91,24.9,0,0
+260,Calle 45,Portal Sur,22,Martes,Despejado,76,27.0,0,2
+261,Bosa,Calle 45,21,Jueves,Lluvia_Leve,75,26.1,0,2
+262,Bosa,Venecia,8,Jueves,Despejado,188,16.1,1,1
+263,Venecia,General Santander,21,Jueves,Despejado,45,4.5,0,2
+264,Portal Sur,Venecia,15,Domingo,Despejado,122,9.0,0,0
+265,Héroes,Venecia,15,Viernes,Despejado,129,27.0,0,1
+266,Ricaurte,Jiménez,21,Domingo,Despejado,144,4.5,0,2
+267,Ricaurte,Calle 76,5,Miercoles,Despejado,87,13.5,0,0
+268,Ricaurte,Portal Sur,20,Miercoles,Lluvia_Fuerte,112,22.3,0,2
+269,Calle 76,Venecia,21,Sabado,Lluvia_Leve,88,24.4,0,2
+270,General Santander,Portal Sur,8,Martes,Despejado,176,19.6,1,1
+271,General Santander,Calle 45,21,Domingo,Lluvia_Leve,100,17.2,0,2
+272,Portal Sur,Venecia,21,Martes,Despejado,137,9.0,0,2
+273,Calle 45,Jiménez,10,Jueves,Lluvia_Fuerte,83,11.2,0,0
+274,Ricaurte,Calle 76,11,Martes,Despejado,105,13.5,0,0
+275,Ricaurte,Héroes,11,Sabado,Lluvia_Leve,115,20.4,0,0
+276,Ricaurte,Héroes,8,Viernes,Lluvia_Leve,247,32.6,1,1
+277,Venecia,Ricaurte,6,Miercoles,Lluvia_Fuerte,142,27.7,1,1
+278,Calle 76,General Santander,11,Domingo,Despejado,74,18.0,0,0
+279,Venecia,Bosa,12,Martes,Despejado,107,4.5,0,0
+280,General Santander,Héroes,6,Lunes,Despejado,176,32.3,1,1
+281,Venecia,Portal Sur,22,Martes,Despejado,100,9.0,0,2
+282,Calle 76,General Santander,14,Miercoles,Despejado,47,18.0,0,0
+283,Bosa,General Santander,22,Sabado,Lluvia_Leve,44,12.8,0,2
+284,Venecia,Calle 45,10,Lunes,Lluvia_Fuerte,90,25.9,0,0
+285,Venecia,Ricaurte,6,Lunes,Despejado,182,20.9,1,1
+286,Ricaurte,Calle 76,22,Viernes,Despejado,104,13.5,0,2
+287,Héroes,Calle 76,13,Martes,Lluvia_Leve,107,7.8,0,0
+288,Ricaurte,Venecia,5,Sabado,Despejado,115,9.0,0,0
+289,General Santander,Venecia,17,Domingo,Despejado,81,4.5,0,0
+290,Bosa,Calle 45,8,Martes,Lluvia_Fuerte,191,38.1,1,1
+291,Calle 45,General Santander,19,Domingo,Despejado,82,13.5,0,2
+292,Ricaurte,Portal Sur,13,Sabado,Despejado,91,18.0,0,0
+293,Bosa,Calle 76,14,Martes,Despejado,104,27.0,0,2
+294,Ricaurte,Bosa,14,Miercoles,Lluvia_Leve,118,15.3,0,0
+295,Venecia,Calle 76,16,Jueves,Lluvia_Leve,100,25.9,0,2
+296,General Santander,Héroes,7,Viernes,Despejado,160,33.9,0,1
+297,Bosa,Portal Sur,22,Viernes,Despejado,108,4.5,0,2
+298,Venecia,Héroes,15,Domingo,Despejado,54,27.0,0,2
+299,General Santander,Calle 76,7,Viernes,Despejado,146,23.9,0,1
+300,Calle 45,Calle 76,6,Viernes,Despejado,195,9.7,1,1
